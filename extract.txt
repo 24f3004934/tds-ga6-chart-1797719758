@@ -1,0 +1,18 @@
+import requests
+import json
+
+# 1. Fetch the GA6 page to find the chart ID
+url = 'https://tds.ds.study.iitm.ac.in/'
+# Use session cookies if needed, or fetch via automated agent
+# Extract assignment ID from the chart page.
+# For example, if assignment ID is 'bar-12345' and values are extracted via headless browser:
+
+data = {
+    "assignment": "YOUR-ID-HERE",
+    "values": {
+        "D01": 10,
+        "D02": 20
+    }
+}
+
+print(json.dumps(data))
